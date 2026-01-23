@@ -3,10 +3,11 @@
 ## Description
 This bot is made for fun and not to do anything too serious. It has various simple commands mostly created to test out the Discord.js API. It also can respond to certain key phrases with hardcoded responses. 
 
-This bot uses Node.js and is deployed on Heroku.
+This bot uses Node.js
 
 ### Bot Add Link
 https://discord.com/oauth2/authorize?client_id=821816503791124523&scope=bot&permissions=2147483647  
+
 _You can only add bots to servers you have MANAGE_GUILD permissions for_
 
 ## Running the Bot
@@ -18,7 +19,7 @@ You will need environment variables set:
 
 
 ## Bot Editing
-Please make sure to run `npm install` to install the required packages before testing. Let me know if you need to test your code so I can turn off the cloud bot.
+Please make sure to run `npm install` to install the required packages before testing.
 
 
 ## Ideas and things to maybe add/change:

@@ -9,11 +9,9 @@ process.on('SIGINT', (signal) => {
 
 //imports
 require('dotenv').config();
-// const Discord = require('discord.js');
 const { parseCommand, parseKeyword } = require('./botActions');
 const { checkedPokeHelp } = require('./pokeutils');
 const { Client, Collection, Intents, Partials } = require('discord.js');
-// const { Client, IntentsBitField  } = require('discord.js');
 const fs = require('node:fs');
 
 // Declare intents
@@ -44,7 +42,7 @@ for (const file of commandFiles) {
 
 // fires when client first connects
 client.on('ready', (readyClient) => {
-    console.log(`Logged in as ${readyClient.user.tag}!!`);
+    console.log(`Logged in as ${readyClient.user.tag}!`);
 });
 
 // Word/Phrase banning
@@ -69,7 +67,6 @@ function filterBannedStrings(msg) {
 
 // fires when any message is created
 client.on('messageCreate', msg => {
-    console.log("messageCreate event detected");
     if(msg.author.bot) { // message came from a bot
         if(msg.author.username == "Pokémize") {
             if(msg.embeds[0]?.title == "A wild Pokémon has appeared!") {
@@ -92,7 +89,6 @@ client.on("disconnect", () => {
 });
 
 client.on('interactionCreate', async (interaction) => {
-    console.log("interactionCreate event detected");
     if (!interaction.isCommand()) return;
 
     const command = client.commands.get(interaction.commandName);
