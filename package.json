@@ -13,11 +13,11 @@
     "@discordjs/builders": "^0.12.0",
     "@discordjs/rest": "^0.3.0",
     "blockhash-core": "^0.1.0",
-    "canvas": "^3.2.1",
-    "discord-api-types": "^0.31.1",
+    "canvas": "^3.2.3",
+    "discord-api-types": "^0.31.2",
     "discord.js": "^13.17.1",
-    "dotenv": "^8.2.0",
-    "node": "^16.14.2"
+    "dotenv": "^8.6.0",
+    "node": "^16.20.2"
   },
   "repository": {
     "type": "git",
